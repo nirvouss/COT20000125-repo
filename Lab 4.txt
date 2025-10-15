@@ -1,0 +1,39 @@
+
+# In Python, a set is an unordered collection of unique elements. 
+# Sets are defined using curly braces `{}` and can be used to perform 
+# various operations like union, intersection, and difference. 
+# Sets are useful for membership testing and eliminating duplicate entries. 
+# Here is an example of how to create and display a set:
+
+my_set = {333,22,1}  # This creates a set with elements 1, 2, 3, 4, 5
+print(my_set)  # Print the set to see its elements
+
+# Practice: Try adding more elements to the set and print it again
+
+
+### Membership Testing
+
+# Sets in Python are particularly useful for testing membership, i.e., 
+# checking whether an element is in a set. This operation is very efficient. 
+# Here is an example of how to test if specific elements are present in a set:
+
+print(4 in my_set)  # Check if 4 is in the set (Should return True)
+print(8 in my_set)  # Check if 8 is in the set (Should return False)
+
+# Practice: Try checking for other elements
+
+
+### Subset and Superset Operations
+
+# A set `A` is a subset of set `B` if all elements of `A` are also elements of `B`. 
+# Similarly, `B` is a superset of `A`. Python provides methods to check these relationships. 
+# Here is how you can check if one set is a subset or a superset:
+
+A = {1, 2, 3}
+B = {1, 2, 3, 4, 5}
+
+print(A.issubset(B))  # Should return True
+print(B.issuperset(A))  # Should return True
+print(A == B)  # Should return False
+
+# Practice: Try creating your own sets and test different relationships
